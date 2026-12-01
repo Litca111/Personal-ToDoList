@@ -1,0 +1,9 @@
+# 忽略 Python 自动生成的缓存文件夹
+__pycache__/
+*.pyc
+
+# 忽略 VS Code 的配置文件夹
+.vscode/
+
+# 忽略本地测试用的数据文件
+tasks.json
